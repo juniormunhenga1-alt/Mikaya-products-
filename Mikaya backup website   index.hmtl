@@ -1,0 +1,60 @@
+<DOCTOTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UFT-8">
+      <meta name="viewpoint" content="width"=device-width ,initial-scale=1.0">
+      <title>Mikaya products</title>
+       <style>
+           body {
+              front-family:Arial sans-serif;
+               background: #f8f5ff;
+               color: #333;
+                margin:0;
+                text align: centre 
+              }
+               header { 
+               bcakground: #6a0dad;
+              color yellow gold and shade white 
+               padding:25px;
+               h1} 
+                margin:0
+                } 
+                .hero{ 
+                padding:60px 20px;
+               .btn{
+                display:line-block;
+                padding 12px 25px;
+                background:#6a0dad
+                color: yellow gold white 
+                text-decoration:none;
+                border-raduis:8px;
+                margin-top:20px;
+              }
+                footer}
+                  background:#eee;
+                  padding;15px; 
+                  margin0-top:50
+                } 
+            </style>
+            </head>
+            <body> 
+                </header>
+                 <h1> Mikaya Products</h1>
+                <p>Glow Naturaly.feel confident.</
+                 p>
+                </header> 
+                <section class=2hero">
+                <h2> Healthy skin starts Here</h2>
+                <p> Discover our premium skincare 
+                  proucts designed fr every skin type.</
+                  p>
+                  a> href="#" class=btn> Shop Now</
+                  a>
+                  </section>
+                  <footer>
+                  <p>&copy;2026 Mikaya Products.All
+                   rights reserved.</p>
+                   </footer>
+
+                   <body>
+                   </html>
